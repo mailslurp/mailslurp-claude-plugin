@@ -21,3 +21,7 @@ Add `https://api.mailslurp.com/mcp` as a remote MCP server. Setup guides for Cla
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+## GitHub Copilot
+
+The [MailSlurp Email QA plugin](plugins/mailslurp-email-qa/) installs the hosted MailSlurp MCP server and two email QA workflows in GitHub Copilot.

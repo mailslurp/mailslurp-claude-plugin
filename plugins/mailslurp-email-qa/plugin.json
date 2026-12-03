@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mailslurp-email-qa",
+  "version": "0.1.0",
+  "description": "Preview transactional email in real email clients and check where test copies land.",
+  "author": {
+    "name": "MailSlurp",
+    "url": "https://www.mailslurp.com/"
+  },
+  "repository": "https://github.com/mailslurp/mailslurp-claude-plugin",
+  "homepage": "https://www.mailslurp.com/docs/mcp/#connect-copilot",
+  "license": "MIT",
+  "keywords": ["email-testing", "email-rendering", "inbox-placement", "qa", "mcp"]
+}
